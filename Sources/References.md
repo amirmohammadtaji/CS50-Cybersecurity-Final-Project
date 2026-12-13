@@ -24,7 +24,7 @@ Used to understand the attack techniques, observed threat actors, web shell depl
 
 **Publisher:** Microsoft
 
-**Date:** July 19, 2025
+**Date:** July 19,2025
 
 **Link:**  
 https://www.microsoft.com/en-us/msrc/blog/2025/07/customer-guidance-for-sharepoint-vulnerability-cve-2025-53770
