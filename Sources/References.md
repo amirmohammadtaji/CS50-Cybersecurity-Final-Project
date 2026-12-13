@@ -40,7 +40,7 @@ Used to review Microsoft's official security guidance, affected products, securi
 
 **Advisory:** 2025-027
 
-**Date:** July 24, 2025
+**Date:** July 24,2025
 
 **Link:**  
 https://www.cert.europa.eu/publications/security-advisories/2025-027/
