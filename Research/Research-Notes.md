@@ -36,7 +36,7 @@ The incident developed during July 2025.
 - **July 8,2025:** Microsoft disclosed and released updates for CVE-2025-49704 and CVE-2025-49706.
 - **July 18,2025:** Active exploitation of a new variation of the ToolShell exploit chain was identified.
 - **July 19, 2025:** Microsoft released emergency security guidance and updates addressing the newly identified vulnerabilities.
-- **July 22, 2025:** Microsoft published additional technical information about the attacks and observed threat actors.
+- **July 22,2025:** Microsoft published additional technical information about the attacks and observed threat actors.
 
 The timeline shows how quickly a vulnerability can become a serious security incident when attackers actively exploit exposed systems.
 
