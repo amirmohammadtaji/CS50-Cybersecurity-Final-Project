@@ -106,7 +106,7 @@ Used as a reference for understanding the campaign and organizing its observed a
 
 **Publisher:** European Commission, ENISA, CERT-EU, and European cybersecurity organizations
 
-**Date:** July 22, 2025
+**Date:** July 22,2025
 
 **Link:**  
 https://www.cert.europa.eu/blog/sharepoint-vulnerabilities-joint-statement
