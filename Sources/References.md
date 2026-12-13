@@ -10,7 +10,7 @@ The references include official vendor reports, cybersecurity advisories, vulner
 
 **Publisher:** Microsoft Security
 
-**Date:** July 22, 2025
+**Date:** July 22,2025
 
 **Link:**  
 https://www.microsoft.com/en-us/security/blog/2025/07/22/disrupting-active-exploitation-of-on-premises-sharepoint-vulnerabilities/
